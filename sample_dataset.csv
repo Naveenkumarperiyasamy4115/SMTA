@@ -1,0 +1,162 @@
+platform,content_type,song_name,artist,hashtag,usage_count,date,engagement,region
+TikTok,Dancing,Blinding Lights,The Weeknd,#TikTokDance,4532,2025-01-01,98765,USA
+TikTok,Gaming,Electric Soul,Neon Lights,#Gaming,3421,2025-01-01,87654,USA
+Instagram,Travel,Levitating,Dua Lipa,#Travel,2890,2025-01-01,56789,Europe
+YouTube,Vlog,As It Was,Harry Styles,#Vlog,3210,2025-01-01,123456,USA
+Twitter,Challenge,Shape of You,Ed Sheeran,#Challenge,1876,2025-01-01,34567,Global
+Snapchat,Anime,Ophelia,The Lumineers,#Anime,2456,2025-01-01,45678,USA
+Reddit,Fun,Sunset Dreams,Luna Nova,#Comedy,1543,2025-01-01,23456,USA
+Pinterest,Fashion,Anti-Hero,Taylor Swift,#Fashion,3890,2025-01-01,67890,USA
+LinkedIn,Technology,New Horizons,Digital Minds,#Tech,897,2025-01-01,12345,Global
+Twitch,Gaming,Game On,Pixel Masters,#Esports,4123,2025-01-01,98765,USA
+BeReal,Challenge,Just Real,Life Vibes,#Challenge2025,2234,2025-01-01,45678,Europe
+TikTok,Dancing,Move It,Dance Kings,#DanceChallenge,5123,2025-01-02,123456,USA
+TikTok,Gaming,Power Play,Game Legends,#GameOn,3987,2025-01-02,87654,USA
+Instagram,Vlog,Daily Life,Vlog Stars,#VlogLife,2123,2025-01-02,56789,Europe
+YouTube,Songs,Musical Journey,Sound Creators,#Music,4456,2025-01-02,123456,USA
+Twitter,Sports,Athletic Life,Sports Fans,#Sports,1234,2025-01-02,34567,USA
+Snapchat,Food,Recipe Magic,Food Lovers,#Food,2876,2025-01-02,45678,USA
+Reddit,Technology,Tech Update,Tech News,#Technology,1654,2025-01-02,23456,Global
+Pinterest,Fashion,Style Goals,Fashion Icons,#Style,3123,2025-01-02,67890,USA
+Twitch,Gaming,Live Games,Gaming Masters,#Twitch,4987,2025-01-02,98765,USA
+BeReal,Travel,Explore World,Travelers,#Adventure,2345,2025-01-02,45678,Global
+TikTok,Dancing,Groove Moves,Dance Crew,#FYP,4654,2025-01-03,123456,USA
+TikTok,Anime,Anime Love,Anime Fans,#Anime,2987,2025-01-03,87654,USA
+Instagram,Challenge,Challenge Time,Challenge Masters,#Trending,3456,2025-01-03,56789,USA
+YouTube,Fitness,Workout Guide,Fitness Gurus,#Fitness,3876,2025-01-03,123456,Global
+Twitter,Fun,Funny Moments,Comedy Central,#Hilarious,2109,2025-01-03,34567,USA
+Snapchat,Music,Song Vibes,Music Lovers,#LiveMusic,2654,2025-01-03,45678,USA
+Reddit,News,Breaking News,News Updates,#News,1876,2025-01-03,23456,Global
+Pinterest,Lifestyle,Life Hacks,Life Style,#Lifestyle,3345,2025-01-03,67890,USA
+Twitch,Gaming,Stream Games,Streamers,#Gaming,4543,2025-01-03,98765,USA
+BeReal,Sports,Game Day,Sports Fans,#Football,2876,2025-01-03,45678,USA
+TikTok,Dancing,Hip Hop Moves,Dance Floor,#ForYou,4876,2025-01-04,123456,USA
+TikTok,Gaming,Gaming Epic,Game Champions,#Gaming,3654,2025-01-04,87654,USA
+Instagram,Songs,Song Covers,Singers,#NewMusic,2987,2025-01-04,56789,USA
+YouTube,Vlog,Day in Life,Daily Vloggers,#DailyVlog,4234,2025-01-04,123456,USA
+Twitter,Challenge,TikTok Challenge,Challenge Fans,#Viral,1987,2025-01-04,34567,USA
+Snapchat,Anime,Anime Series,Anime Fans,#Otaku,2543,2025-01-04,45678,USA
+Reddit,Food,Food Reviews,Food Critics,#Foodie,1765,2025-01-04,23456,USA
+Pinterest,Beauty,Beauty Tips,Beauty Queens,#Beauty,3876,2025-01-04,67890,USA
+Twitch,Gaming,Gaming Stream,Gaming Legends,#Esports,4765,2025-01-04,98765,USA
+BeReal,Food,Food Adventures,Food Lovers,#Recipe,2654,2025-01-04,45678,USA
+TikTok,Dancing,Tap Dance,Dancers,#TikTokDance,4543,2025-01-05,123456,USA
+TikTok,Gaming,RPG Quest,Game Masters,#GamingSetup,3987,2025-01-05,87654,USA
+Instagram,Travel,Beach Life,Travelers,#Wanderlust,2876,2025-01-05,56789,Europe
+YouTube,Music,Live Concert,Musicians,#Concert,4123,2025-01-05,123456,USA
+Twitter,Fitness,Gym Goals,Fitness Fans,#HealthyLifestyle,2234,2025-01-05,34567,USA
+Snapchat,Sports,Basketball,Sports Fans,#Basketball,2345,2025-01-05,45678,USA
+Reddit,Technology,AI News,Tech Fans,#Innovation,1876,2025-01-05,23456,Global
+Pinterest,Fashion,Outfit Ideas,Fashion Lovers,#OOTD,3654,2025-01-05,67890,USA
+Twitch,Gaming,Retro Gaming,Gaming Fans,#Twitch,4234,2025-01-05,98765,USA
+BeReal,Arts,Creative Time,Artists,#Art,2987,2025-01-05,45678,USA
+TikTok,Dancing,Ballet Moves,Dancers,#DanceChallenge,4876,2025-01-06,123456,USA
+TikTok,Challenge,Lip Sync,Challenge Fans,#LipSync,3456,2025-01-06,87654,USA
+Instagram,Lifestyle,Morning Routine,Life Bloggers,#Lifestyle,2765,2025-01-06,56789,USA
+YouTube,Gaming,Game Review,Game Reviewers,#GameReview,4345,2025-01-06,123456,USA
+Twitter,Entertainment,Movie News,Entertainment,#Movies,2109,2025-01-06,34567,USA
+Snapchat,Fun,Comedy Time,Comedians,#Entertaining,2543,2025-01-06,45678,USA
+Reddit,Music,Music Discussion,Music Fans,#Musician,1987,2025-01-06,23456,USA
+Pinterest,DIY,DIY Projects,Crafters,#DIY,3234,2025-01-06,67890,USA
+Twitch,Gaming,Speedrun Games,Speedrunners,#Gaming,4654,2025-01-06,98765,USA
+BeReal,Travel,City Explorer,Travel Lovers,#CityTour,2876,2025-01-06,45678,Global
+TikTok,Dancing,Latin Moves,Dancers,#DanceChallenge,4765,2025-01-07,123456,USA
+TikTok,Vlog,Day Vlog,Vloggers,#DailyVlog,3876,2025-01-07,87654,USA
+Instagram,Fashion,Outfit Goals,Fashion Icons,#Fashionista,2987,2025-01-07,56789,USA
+YouTube,Anime,Anime Review,Anime Fans,#AnimeLovers,3654,2025-01-07,123456,USA
+Twitter,Sports,Game Highlights,Sports Fans,#Athletic,1876,2025-01-07,34567,USA
+Snapchat,Travel,Travel Vlog,Travelers,#TravelBlog,2456,2025-01-07,45678,USA
+Reddit,Gaming,Game Discussion,Gamers,#Gaming,1765,2025-01-07,23456,USA
+Pinterest,Food,Recipe Ideas,Cooks,#Cooking,3876,2025-01-07,67890,USA
+Twitch,Gaming,Co-op Gaming,Gaming Team,#Gaming,4987,2025-01-07,98765,USA
+BeReal,Music,Music Practice,Musicians,#Music,2654,2025-01-07,45678,USA
+TikTok,Dancing,Salsa Dance,Dancers,#TikTokDance,4543,2025-01-08,123456,USA
+TikTok,Gaming,Mobile Games,Mobile Gamers,#MobileGaming,3456,2025-01-08,87654,USA
+Instagram,Travel,Adventure Time,Adventurers,#Adventure,2876,2025-01-08,56789,Europe
+YouTube,Fitness,Yoga Class,Yoga Instructors,#Fitness,4234,2025-01-08,123456,USA
+Twitter,Fun,Jokes Time,Comedians,#Comedy,2234,2025-01-08,34567,USA
+Snapchat,Challenge,Snap Challenge,Challenge Fans,#Challenge,2876,2025-01-08,45678,USA
+Reddit,Tech,Software Review,Tech Reviews,#Technology,1654,2025-01-08,23456,Global
+Pinterest,Fashion,Style Guide,Fashion Guides,#Style,3765,2025-01-08,67890,USA
+Twitch,Gaming,FPS Gaming,FPS Players,#Esports,4876,2025-01-08,98765,USA
+BeReal,Lifestyle,Night Routine,Life Bloggers,#LifeStyle,2987,2025-01-08,45678,USA
+TikTok,Dancing,Wedding Dance,Dancers,#WeddingDance,4654,2025-01-09,123456,USA
+TikTok,Songs,Song Covers,Singers,#SoundTrack,3876,2025-01-09,87654,USA
+Instagram,Vlog,Vlog Series,Vloggers,#VloggingCommunity,2765,2025-01-09,56789,USA
+YouTube,Music,Music Production,Producers,#MusicProduction,4123,2025-01-09,123456,USA
+Twitter,Anime,Anime Discussion,Anime Fans,#Manga,2109,2025-01-09,34567,USA
+Snapchat,Food,Cooking Show,Chefs,#Cooking,2654,2025-01-09,45678,USA
+Reddit,Gaming,Indie Games,Indie Gamers,#IndieGames,1876,2025-01-09,23456,USA
+Pinterest,Lifestyle,Life Tips,Life Coaches,#LifeTips,3456,2025-01-09,67890,USA
+Twitch,Gaming,Strategy Games,Strategy Players,#Gaming,4345,2025-01-09,98765,USA
+BeReal,Gaming,Gaming Time,Gamers,#Gaming,2876,2025-01-09,45678,USA
+TikTok,Dancing,Street Dance,Dancers,#DanceChallenge,4876,2025-01-10,123456,USA
+TikTok,Challenge,Dance Challenge,Dancers,#Challenge2025,3765,2025-01-10,87654,USA
+Instagram,Challenge,Challenge Accepted,Challenge Fans,#Trending,2987,2025-01-10,56789,USA
+YouTube,Vlog,Travel Vlog,Travel Vloggers,#TravelBlog,4234,2025-01-10,123456,USA
+Twitter,Technology,Tech News,Tech News,#TechNews,1987,2025-01-10,34567,Global
+Snapchat,Anime,Anime Episodes,Anime Fans,#AnimeFan,2543,2025-01-10,45678,USA
+Reddit,Fun,Funny Stories,Storytellers,#Hilarious,1765,2025-01-10,23456,USA
+Pinterest,Beauty,Makeup Tips,Beauty Lovers,#Beauty,3876,2025-01-10,67890,USA
+Twitch,Gaming,Multiplayer Games,Gamers,#Gaming,4765,2025-01-10,98765,USA
+BeReal,Sports,Workout Time,Fitness Fans,#Fitness,2654,2025-01-10,45678,USA
+TikTok,Dancing,Contemporary Dance,Dancers,#DanceChallenge,4543,2025-01-11,123456,USA
+TikTok,Vlog,Life Vlog,Vloggers,#VlogLife,3876,2025-01-11,87654,USA
+Instagram,Fashion,Fashion Show,Fashion Models,#Fashion,2876,2025-01-11,56789,USA
+YouTube,Gaming,Game Walkthrough,Game Walkthroughs,#Gaming,4345,2025-01-11,123456,USA
+Twitter,Challenge,Meme Challenge,Meme Creators,#Viral,2234,2025-01-11,34567,USA
+Snapchat,Travel,Travel Stories,Travelers,#Travel,2456,2025-01-11,45678,USA
+Reddit,Music,Album Review,Music Critics,#Music,1876,2025-01-11,23456,USA
+Pinterest,Food,Food Photography,Food Lovers,#Foodie,3654,2025-01-11,67890,USA
+Twitch,Gaming,Casual Games,Casual Players,#Gaming,4234,2025-01-11,98765,USA
+BeReal,Arts,Creative Work,Artists,#Art,2987,2025-01-11,45678,USA
+TikTok,Dancing,Freestyle Dance,Dancers,#DanceChallenge,4876,2025-01-12,123456,USA
+TikTok,Gaming,Puzzle Games,Puzzle Fans,#Gaming,3654,2025-01-12,87654,USA
+Instagram,Music,Music Videos,Musicians,#Music,2765,2025-01-12,56789,USA
+YouTube,Challenge,Trending Challenge,Challenge Masters,#Trending,4456,2025-01-12,123456,USA
+Twitter,Fun,Funny Videos,Video Creators,#Hilarious,2109,2025-01-12,34567,USA
+Snapchat,Comedy,Comedy Sketches,Comedians,#Entertainment,2654,2025-01-12,45678,USA
+Reddit,Tech,Gadget Review,Tech Reviews,#Tech,1765,2025-01-12,23456,Global
+Pinterest,Lifestyle,Home Decor,Interior Designers,#HomeDecor,3876,2025-01-12,67890,USA
+Twitch,Gaming,Horror Games,Horror Fans,#Gaming,4765,2025-01-12,98765,USA
+BeReal,Fitness,Cardio Work,Fitness Fans,#Fitness,2876,2025-01-12,45678,USA
+TikTok,Dancing,Group Dance,Dance Crews,#DanceChallenge,4543,2025-01-13,123456,USA
+TikTok,Anime,Anime Shorts,Anime Fans,#Anime,3987,2025-01-13,87654,USA
+Instagram,Travel,Beach Vibes,Travel Lovers,#Wanderlust,2876,2025-01-13,56789,Europe
+YouTube,Fitness,HIIT Workout,Fitness Coaches,#Fitness,4123,2025-01-13,123456,USA
+Twitter,Sports,Match Updates,Sports Fans,#Sports,2234,2025-01-13,34567,USA
+Snapchat,Music,Music Covers,Musicians,#Music,2345,2025-01-13,45678,USA
+Reddit,Entertainment,Entertainment News,Entertainment News,#Movies,1876,2025-01-13,23456,USA
+Pinterest,DIY,DIY Crafts,Craft Lovers,#DIY,3654,2025-01-13,67890,USA
+Twitch,Gaming,Racing Games,Racers,#Gaming,4234,2025-01-13,98765,USA
+BeReal,Music,Guitar Practice,Musicians,#Music,2987,2025-01-13,45678,USA
+TikTok,Dancing,Partner Dance,Dancers,#DanceChallenge,4876,2025-01-14,123456,USA
+TikTok,Challenge,Food Challenge,Challenge Fans,#Challenge2025,3456,2025-01-14,87654,USA
+Instagram,Lifestyle,Wellness Tips,Wellness Coaches,#Wellness,2765,2025-01-14,56789,USA
+YouTube,Songs,Acoustic Songs,Acoustic Artists,#Music,4345,2025-01-14,123456,USA
+Twitter,Technology,AI Updates,Tech Enthusiasts,#Innovation,2109,2025-01-14,34567,Global
+Snapchat,Travel,Mountain Trip,Adventure Seekers,#Adventure,2876,2025-01-14,45678,USA
+Reddit,Gaming,Gaming News,Gaming News,#Gaming,1765,2025-01-14,23456,USA
+Pinterest,Fashion,Accessory Ideas,Fashion Lovers,#Fashionista,3876,2025-01-14,67890,USA
+Twitch,Gaming,Adventure Games,Adventure Players,#Gaming,4876,2025-01-14,98765,USA
+BeReal,Travel,City Walk,Explorers,#Adventure,2654,2025-01-14,45678,Global
+TikTok,Dancing,Jazz Dance,Dancers,#DanceChallenge,4765,2025-01-15,123456,USA
+TikTok,Vlog,Fashion Vlog,Fashion Vloggers,#Fashion,3876,2025-01-15,87654,USA
+Instagram,Food,Dessert Ideas,Dessert Lovers,#Food,2987,2025-01-15,56789,USA
+YouTube,Anime,Anime Compilation,Anime Lovers,#Anime,4234,2025-01-15,123456,USA
+Twitter,Entertainment,Celebrity News,Celebrity Fans,#Entertainment,2234,2025-01-15,34567,USA
+Snapchat,Challenge,Challenge Request,Followers,#Challenge,2654,2025-01-15,45678,USA
+Reddit,Music,New Releases,Music Fans,#NewMusic,1876,2025-01-15,23456,USA
+Pinterest,Beauty,Hair Care,Hair Lovers,#Beauty,3654,2025-01-15,67890,USA
+Twitch,Gaming,Action Games,Action Fans,#Gaming,4345,2025-01-15,98765,USA
+BeReal,Lifestyle,Evening Vibes,Lifestyle Lovers,#Lifestyle,2876,2025-01-15,45678,USA
+TikTok,Dancing,K-pop Dance,K-pop Fans,#DanceChallenge,4543,2025-01-16,123456,USA
+TikTok,Gaming,Indie Games,Indie Game Fans,#Gaming,3654,2025-01-16,87654,USA
+Instagram,Sports,Fitness Goals,Fitness Lovers,#Fitness,2876,2025-01-16,56789,USA
+YouTube,Travel,City Guide,Travel Guides,#Travel,4123,2025-01-16,123456,USA
+Twitter,Fun,Meme Time,Meme Lovers,#Memes,2109,2025-01-16,34567,USA
+Snapchat,Food,Quick Recipes,Home Cooks,#Recipe,2543,2025-01-16,45678,USA
+Reddit,Tech,Computer Builds,Tech Builders,#Technology,1765,2025-01-16,23456,Global
+Pinterest,Lifestyle,Organization Tips,Organizers,#Organization,3876,2025-01-16,67890,USA
+Twitch,Gaming,Battle Royale,Battle Royale Fans,#Gaming,4876,2025-01-16,98765,USA
+BeReal,Arts,Painting Time,Artists,#Art,2987,2025-01-16,45678,USA
